@@ -36,3 +36,9 @@ skale są różne, dlatego ustawienie mielenia łączy kawę, metodę parzenia i
 - Historia zakupów i zmian ceny danej kawy.
 - Filtrowanie kaw po palarni, stopniu palenia, metodzie parzenia i nucie smakowej.
 - Wyszukiwanie kaw po nazwie.
+
+## Technologie
+
+- [Python](https://www.python.org/): język programowania
+- [Django](https://www.djangoproject.com/): framework webowy (**od labu 3**)
+- [git](https://git-scm.com/) i [GitHub](https://github.com/): kontrola wersji
