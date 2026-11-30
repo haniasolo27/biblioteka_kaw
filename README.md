@@ -1,14 +1,18 @@
-### 1. Biblioteka kaw: domowy katalog kaw i ustawień młynka ⭐ (wybrany)
+# ☕ Biblioteka kaw
+
+Projekt zaliczeniowy z przedmiotu „Projektowanie aplikacji webowych” (SWPS).
+
+## 1. Biblioteka kaw: domowy katalog kaw i ustawień młynka
 
 **Problem:** kupuję kawę, metodą prób i błędów szukam dla niej odpowiedniego ustawienia młynka,
-nigdzie go nie zapisuję. Kupując kawę ponownie, trzeba rozpocząć cały proces od początku (czyli kilka pierwszych kaw jest do wylania). Dodatkowo, kady młynek i metoda parzenia wymagają swojego poziomu mielenia.
+nigdzie go nie zapisuję. Kupując kawę ponownie, trzeba rozpocząć cały proces od początku (czyli kilka pierwszych kaw jest do wylania). Dodatkowo, kazdy młynek i metoda parzenia wymagają swojego poziomu mielenia.
 
 **Rozwiązanie:** aplikacja dla domowych miłośników kawy, w której zapisuję kawy, ich ceny
 oraz – co najważniejsze – **sprawdzone ustawienie mielenia dla każdej metody parzenia**.
 Ta sama kawa potrzebuje innego mielenia do espresso, a innego do dripa, a na różnych młynkach
 skale są różne, dlatego ustawienie mielenia łączy kawę, metodę parzenia i młynek.
 
-#### Co przechowuje aplikacja
+## Co przechowuje aplikacja
 
 - **Palarnia:** nazwa, miasto, strona internetowa.
 - **Kawa:** nazwa, palarnia, stopień palenia (jasna / średnia / ciemna), obróbka (np. myta, naturalna), opis smaku.
@@ -20,7 +24,7 @@ skale są różne, dlatego ustawienie mielenia łączy kawę, metodę parzenia i
   (np. „trochę za kwaśna, następnym razem drobniej”).
 - **Zakup:** która kawa, data zakupu, cena, waga opakowania, sklep.
 
-#### Powiązania
+## Powiązania
 
 - Palarnia ma wiele kaw, a kawa pochodzi z jednej palarni.
 - Kawa może mieć wiele nut smakowych, a nuta smakowa występuje w wielu kawach.
@@ -28,7 +32,7 @@ skale są różne, dlatego ustawienie mielenia łączy kawę, metodę parzenia i
 - Kawa może mieć wiele ustawień mielenia (np. osobne dla espresso i dla dripa).
 - Każde ustawienie mielenia dotyczy jednej kawy, jednej metody parzenia i jednego młynka.
 
-#### Planowane funkcje
+## Planowane funkcje
 
 - Dodawanie i edycja kaw, palarni, metod parzenia i młynków w panelu administracyjnym.
 - Zapisywanie sprawdzonego ustawienia mielenia dla danej kawy, metody i młynka.
@@ -42,3 +46,11 @@ skale są różne, dlatego ustawienie mielenia łączy kawę, metodę parzenia i
 - [Python](https://www.python.org/): język programowania
 - [Django](https://www.djangoproject.com/): framework webowy (**od labu 3**)
 - [git](https://git-scm.com/) i [GitHub](https://github.com/): kontrola wersji
+
+## Uruchomienie
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
