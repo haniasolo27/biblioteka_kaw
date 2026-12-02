@@ -15,7 +15,9 @@ skale są różne, dlatego ustawienie mielenia łączy kawę, metodę parzenia i
 ## Co przechowuje aplikacja
 
 - **Palarnia:** nazwa, miasto, strona internetowa.
-- **Kawa:** nazwa, palarnia, stopień palenia (jasna / średnia / ciemna), obróbka (np. myta, naturalna), opis smaku.
+- **Kawa:** nazwa, palarnia, stopień palenia (jasna / średnia / ciemna), obróbka (np. myta, naturalna), opis smaku, oznaczenie „mam na półce” (czy kawa jest teraz w domu), oznaczenie „ulubiona” i moja notatka.
+- **Kawa:** nazwa, palarnia, stopień palenia (jasna / średnia / ciemna), obróbka (np. myta, naturalna), opis smaku,
+  **Przepis** oznaczenie „mam na półce” (czy kawa jest teraz w domu), oznaczenie „ulubiona” i moja notatka.
 - **Nuta smakowa:** np. czekolada, orzechy, owoce cytrusowe, karmel.
 - **Metoda parzenia:** np. espresso, drip (V60), aeropress, french press, kawiarka.
 - **Młynek:** nazwa / model i zakres skali mielenia (np. 0–40).
@@ -31,6 +33,8 @@ skale są różne, dlatego ustawienie mielenia łączy kawę, metodę parzenia i
 - Kawa może mieć wiele zakupów (ta sama kawa kupowana wielokrotnie, w różnych cenach).
 - Kawa może mieć wiele ustawień mielenia (np. osobne dla espresso i dla dripa).
 - Każde ustawienie mielenia dotyczy jednej kawy, jednej metody parzenia i jednego młynka.
+- Kawa może pasować do wielu przepisów, a przepis może pasować do wielu kaw.
+- Przepis korzysta z jednej metody parzenia, a jedna metoda może być używana w wielu przepisach.
 
 ## Planowane funkcje
 
@@ -40,6 +44,10 @@ skale są różne, dlatego ustawienie mielenia łączy kawę, metodę parzenia i
 - Historia zakupów i zmian ceny danej kawy.
 - Filtrowanie kaw po palarni, stopniu palenia, metodzie parzenia i nucie smakowej.
 - Wyszukiwanie kaw po nazwie.
+- Oznaczanie kawy jako „mam na półce” i szybki podgląd kaw, które są teraz w domu.
+- Dodawanie kaw do ulubionych i własnych notatek do kawy.
+- Przepisy na napoje kawowe i przypisywanie kaw do przepisów, do których najlepiej pasują.
+
 
 ## Technologie
 
