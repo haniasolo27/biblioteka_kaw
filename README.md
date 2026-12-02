@@ -41,7 +41,6 @@ skale są różne, dlatego ustawienie mielenia łączy kawę, metodę parzenia i
 - Dodawanie i edycja kaw, palarni, metod parzenia i młynków w panelu administracyjnym.
 - Zapisywanie sprawdzonego ustawienia mielenia dla danej kawy, metody i młynka.
 - Strona kawy pokazująca „jak ją mielić” dla każdej metody parzenia.
-- Historia zakupów i zmian ceny danej kawy.
 - Filtrowanie kaw po palarni, stopniu palenia, metodzie parzenia i nucie smakowej.
 - Wyszukiwanie kaw po nazwie.
 - Oznaczanie kawy jako „mam na półce” i szybki podgląd kaw, które są teraz w domu.
