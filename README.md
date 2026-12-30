@@ -15,9 +15,7 @@ skale są różne, dlatego ustawienie mielenia łączy kawę, metodę parzenia i
 ## Co przechowuje aplikacja
 
 - **Palarnia:** nazwa, miasto, strona internetowa.
-- **Kawa:** nazwa, palarnia, stopień palenia (jasna / średnia / ciemna), obróbka (np. myta, naturalna), opis smaku, oznaczenie „mam na półce” (czy kawa jest teraz w domu), oznaczenie „ulubiona” i moja notatka.
-- **Kawa:** nazwa, palarnia, stopień palenia (jasna / średnia / ciemna), obróbka (np. myta, naturalna), opis smaku,
-  **Przepis** oznaczenie „mam na półce” (czy kawa jest teraz w domu), oznaczenie „ulubiona” i moja notatka.
+- **Kawa:** nazwa, palarnia, stopień palenia (jasna / średnia / ciemna), obróbka (np. myta, naturalna), kraj pochodzenia, opis smaku, link do sklepu, oznaczenie „mam na półce” (czy kawa jest teraz w domu), oznaczenie „ulubiona” i moja notatka.
 - **Nuta smakowa:** np. czekolada, orzechy, owoce cytrusowe, karmel.
 - **Metoda parzenia:** np. espresso, drip (V60), aeropress, french press, kawiarka.
 - **Młynek:** nazwa / model i zakres skali mielenia (np. 0–40).
@@ -25,6 +23,7 @@ skale są różne, dlatego ustawienie mielenia łączy kawę, metodę parzenia i
   ilość kawy (g), ilość wody (ml), czas parzenia, ocena i notatka
   (np. „trochę za kwaśna, następnym razem drobniej”).
 - **Zakup:** która kawa, data zakupu, cena, waga opakowania, sklep.
+- **Przepis:** nazwa napoju, metoda parzenia, składniki, kroki i pasujące kawy.
 
 ## Powiązania
 
@@ -51,7 +50,7 @@ skale są różne, dlatego ustawienie mielenia łączy kawę, metodę parzenia i
 ## Technologie
 
 - [Python](https://www.python.org/): język programowania
-- [Django](https://www.djangoproject.com/): framework webowy (**od labu 3**)
+- [Django](https://www.djangoproject.com/): framework webowy
 - [git](https://git-scm.com/) i [GitHub](https://github.com/): kontrola wersji
 
 ## Uruchomienie
@@ -60,4 +59,8 @@ skale są różne, dlatego ustawienie mielenia łączy kawę, metodę parzenia i
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
+python manage.py migrate
+python manage.py createsuperuser
+python manage.py runserver
 ```
+
